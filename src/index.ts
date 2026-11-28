@@ -51,7 +51,7 @@ declare module '@deepseek-ai/cordis' {
 
 const identifier = /^[\p{L}\p{N}][\p{L}\p{N}_.-]*$/u
 
-const nativeTools = ['read', 'glob', 'grep']
+const nativeTools = ['read', 'read_image', 'glob', 'grep', 'write', 'edit', 'apply_patch', 'bash']
 
 export const Config = z.object({
   projects: z.any(),

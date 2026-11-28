@@ -94,7 +94,8 @@ test('DSH workspace snapshots expose live names and retain explicit project boun
   const im = 'im:' + JSON.stringify(['telegram', 'chat', 'user'])
 
   assert.deepEqual(registry.query(owner, 'workspace one'), [{
-    id: native.id, description: native.title, nodeId: 'laptop', stack: [], permissions: ['read', 'glob', 'grep'],
+    id: native.id, description: native.title, nodeId: 'laptop', stack: [],
+    permissions: ['read', 'read_image', 'glob', 'grep', 'write', 'edit', 'apply_patch', 'bash'],
   }])
   assert.deepEqual(registry.query(im).map(project => project.id), [native.id])
   assert.deepEqual(registry.query('alice').map(project => project.id), ['restricted'])
