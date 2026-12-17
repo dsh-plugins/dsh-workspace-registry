@@ -26,15 +26,15 @@
     "cordis.patch.yml"
   ],
   "engines": {
-    "node": ">=24.0.0",
-    "dsh": "0.2.3-alpha.2"
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": "^0.3.0-rc.3"
   },
   "publishConfig": {
     "access": "public"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "4.2.0-alpha.1",
-    "@deepseek-ai/schemastery": "3.20.0-alpha.1"
+    "@deepseek-ai/cordis": "^4.2.1",
+    "@deepseek-ai/schemastery": "^3.20.1"
   },
   "scripts": {
     "build": "tsc -b tsconfig.release.json",
